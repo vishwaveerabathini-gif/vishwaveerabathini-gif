@@ -639,38 +639,6 @@ AI Applications
 
 </div>
 
-📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=vishwaveerabathini-gif&bg_color=0D1117&color=FFFFFF&line=6C63FF&point=FFFFFF&area_color=6C63FF&area=true&hide_border=true" width="100%"/>
-
-</div>
-
-🐍 Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%"/>
-
-</div>
-
-🌐 My Portfolio
-
-<div align="center">
-
-<a href="https://vishwa-portfolio.vercel.app/">
-
-<img src="https://img.shields.io/badge/🚀%20VISIT%20MY%20PORTFOLIO-6C63FF?style=for-the-badge&labelColor=111827"/>
-
-</a>
-
-<br><br>
-
-My portfolio showcases my projects, skills, experiments, and development journey.
-
-</div>
-
 🔗 Connect With Me
 
 <div align="center">
