@@ -621,24 +621,6 @@ AI Applications
 
 </div>
 
-📊 GitHub Statistics
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=vishwaveerabathini-gif&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=transparent&title_color=6C63FF&icon_color=6C63FF&text_color=C9D1D9&bg_color=0D1117" width="49%"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vishwaveerabathini-gif&layout=compact&langs_count=8&hide_border=true&theme=transparent&title_color=6C63FF&text_color=C9D1D9&bg_color=0D1117" width="49%"/>
-
-</div>
-
-🏆 GitHub Achievements
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=vishwaveerabathini-gif&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&column=6" width="100%"/>
-
-</div>
-
 🔗 Connect With Me
 
 <div align="center">
